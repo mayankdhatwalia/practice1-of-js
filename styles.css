@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #fff;
+}
+.container {
+  border: 2px solid #222;
+  padding: 20px;
+  margin-bottom: 24px;
+  width: 800px;
+  background: #fff;
+}
+textarea {
+  width: 97%;
+  height: 120px;
+  font-size: 16px;
+  padding: 8px;
+  margin-bottom: 12px;
+  resize: vertical;
+  font-family: Consolas, monospace;
+}
+.counter {
+  font-weight: bold;
+}
+h2 {
+  margin-top: 0;
+  font-size: 2em;
+}
